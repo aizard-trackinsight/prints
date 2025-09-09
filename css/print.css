@@ -1,0 +1,91 @@
+
+/* les styles print, qui ne s’appliqueront pas à l’écran */
+
+
+
+@page {
+  size: A4;
+
+  /* background-color: lightcoral; */
+  margin: 25mm 10mm 20mm 10mm;
+}
+
+@page :first {
+  /* background-color: black;
+  color:white; */
+}
+
+@page :left{
+  /* margin: 33mm 23mm 65mm 45mm;  */
+}
+@page :right{
+  /* margin: 33mm 45mm 65mm 23mm; */
+  /* margin: 30mm 10mm; */
+}
+
+.pagebreak { 
+  page-break-before: always;
+}
+
+@page {
+
+  /* @top {
+    background-color: blue;
+  } */
+
+  @top-left {
+    content: element(leftTitleRunning);
+  }
+ 
+  @top-center {
+    content: "";
+  }
+
+  @top-right {
+    content: element(titleRunning);
+    /* text-align: right; */
+  }
+
+  @bottom-left {
+    /* content:"left"; */
+    content: element(footerContent);
+    font-size: 9px;
+  }
+
+  @bottom-right {
+    content: counter(page) "/" counter(pages);
+    font-size: 9px;
+  
+  }
+  @bottom-center {
+
+    content: string(title);
+  
+  }
+}
+/* 
+@page :nth(9) {
+  background: rgb(247, 243, 252);  
+} */
+
+/* @page:has(+ div.splash) {
+  background: rgb(247, 243, 252);  
+} */
+.pagedjs_pagebox:has(div.splash) {
+  background: rgb(247, 243, 252);  
+} 
+/* .pagedjs_sheet:has(div.splash) */
+
+/* .pagedjs_margin-left, .pagedjs_margin-bottom-left-corner-holder, .pagedjs_margin-top-left-corner-holder {
+  border-left: 6px solid #112540;
+} */
+
+
+.pagedjs_margin-top, .pagedjs_margin-top-right-corner-holder, .pagedjs_margin-top-left-corner-holder {
+  border-top: 6px solid #112540;
+}
+
+/* .pagedjs_margin-bottom, .pagedjs_margin-bottom-right-corner-holder, .pagedjs_margin-bottom-left-corner-holder {
+  border-bottom: 6px solid #112540;
+} */
+

@@ -1,0 +1,29 @@
+{
+  "name": "@trackinsight/prints",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "release": "standard-version && git push --follow-tags origin master && npm publish"
+  },
+  "author": "Arnaud Izard",
+  "license": "ISC",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/trackinsight/prints.git"
+  },
+  "dependencies": {
+    "lodash": "^4.17.21",
+    "marked": "^15.0.4",
+    "pagedjs": "^0.4.3",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.6.4",
+    "standard-version": "^9.5.0"
+  }
+}

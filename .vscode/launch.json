@@ -1,0 +1,17 @@
+{
+  "configurations": [
+    {
+      "name": "Launch dev.js",
+      "program": "${workspaceFolder}/dev.js",
+      "env": {
+        "tmpPath": "${workspaceFolder}/tmp",
+      },
+      "request": "launch",
+      "skipFiles": [
+        "<node_internals>/**"
+      ],
+      "type": "node",
+      "runtimeVersion":"21"
+    },   
+  ]
+}
